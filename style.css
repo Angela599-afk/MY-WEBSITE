@@ -1,0 +1,263 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+ 
+<head> 
+    <meta charset="UTF-8"> 
+ 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+ 
+    <title>My First Website</title> 
+ 
+    <style> 
+ 
+        body { 
+            font-family: Arial, Times New Roman; 
+            margin: 0; 
+            background-color: #90EE90;
+            color: #333; 
+        } 
+ 
+        header { 
+            background-color: #008000;
+            color: white; 
+            text-align: center; 
+            padding: 30px; 
+        } 
+ 
+        nav { 
+            background-color: #98FB98;I
+            text-align: center; 
+            padding: 15px; 
+        } 
+ 
+        nav a { 
+            color: white; 
+            text-decoration: none; 
+            margin: 20px; 
+            font-weight: bold; 
+        } 
+ 
+        nav a:hover { 
+            color: yellow; 
+        } 
+ 
+        section { 
+            background-color: white; 
+            margin: 25px auto; 
+            padding: 25px;             width: 80%; 
+            border-radius: 10px; 
+            box-shadow: 0 2px 8px gray; 
+        } 
+ 
+        h2 { 
+            color: #1769aa; 
+        } 
+ 
+        img { 
+            display: block; 
+            width: 300px; 
+            margin: 20px auto; 
+            border-radius: 10px; 
+        } 
+ 
+        table { 
+            width: 100%; 
+            border-collapse: collapse; 
+        } 
+ 
+        th, td { 
+            border: 1px solid #999; 
+            padding: 10px; 
+            text-align: center; 
+        } 
+ 
+        th { 
+            background-color: #1769aa; 
+            color: white; 
+        } 
+ 
+        footer { 
+            background-color:#008000; 
+            color: white; 
+            text-align: center; 
+            padding: 20px; 
+            margin-top: 30px; 
+        } 
+ 
+        .button { 
+            display: inline-block; 
+            background-color: #1769aa; 
+            color: white; 
+            padding: 12px 20px; 
+            text-decoration: none; 
+            border-radius: 5px; 
+        } 
+ 
+        .button:hover { 
+            background-color: #90EE90;        } 
+ 
+    </style> 
+</head> 
+ 
+<body> 
+ 
+    <header> 
+        <h1>Angela's Little World</h1> 
+        <p>Created Using Notepad and HTML</p> 
+    </header> 
+ 
+    <nav> 
+        <a href="#home">Home</a> 
+        <a href="#about">About</a> 
+        <a href="#topic">My Topic</a> 
+        <a href="#contact">Contact</a> 
+    </nav> 
+ 
+    <section id="home"> 
+ 
+        <h2>Welcome!</h2> 
+ 
+        <p> 
+            Welcome to my first website! 
+            I created this webpage using Notepad, 
+            HTML, and CSS. 
+        </p> 
+ 
+        <p> 
+            This website demonstrates the basic elements 
+            of web development. 
+        </p> 
+ 
+    </section> 
+ 
+    <section id="about"> 
+ 
+        <h2>About Me</h2> 
+ 
+        <p> 
+            My name is <strong>Angela P. Bueno</strong>. 
+            I am a Grade 12 student from San Vicente, Libmanan Camarines Sur. 
+        </p> 
+ 
+        <p> 
+            I am in maintaining a healthy lifestyle through regular exercise, eating nutritious foods, getting enough sleep, and taking care of my physical and mental well-being.      </p> 
+ 
+        <ul> 
+            <li>Student</li> 
+            <li>Wellness</li> 
+            <li>Learner</li> 
+        </ul> 
+ 
+    </section> 
+ 
+    <section id="topic"> 
+ 
+        <h2>My Healthy Lifestyle</h2> 
+ 
+        <p> 
+            My favorite topic is 
+            <strong>Healthy Lifestyle</strong>. 
+        </p> 
+ 
+        <img src="file:///C:/Users/Admin/Desktop/AKO%20TO%20SI%20ANGELA/4b1df9fd-b5a2-46f1-9147-a375fa928547.jpeg">
+ 
+        <h3>Because it teaches me how to take care of my body and mind </h3> 
+ 
+        <ol> 
+            <li>It helps me to take care of our body and mind.</li> 
+            <li>It improves my health.</li> 
+            <li>It encourages my healthy habits.</li> 
+            <li>It creates new opportunites to growth .</li> 
+        </ol> 
+ 
+    </section> 
+ 
+    <section> 
+ 
+        <h2>Healthy habits Example</h2> 
+ 
+        <table> 
+ 
+            <tr> 
+                <th>Healthy habits</th> 
+                <th>Purpose</th> 
+                <th>Example</th> 
+            </tr> 
+ 
+            <tr> 
+                <td>Regular Exercise</td> 
+                <td>Improves physical fitness and health </td> 
+                <td>Jogging,waling,cycling</td> 
+            </tr> 
+ 
+            <tr> 
+                <td>Healthy Eating</td> 
+                <td>Provides nutrients and energy</td> 
+                <td>Eating fruits and vegetables</td> 
+            </tr> 
+ 
+            <tr> 
+                <td>Adequate Sleep</td> 
+                <td>Improves concentration and well-being</td> 
+                <td>Sleeping 8 hours every night</td> 
+            </tr> 
+ 
+        </table> 
+ 
+    </section> 
+ 
+    <section id="contact"> 
+ 
+        <h2>Contact Me</h2> 
+ 
+        <p> 
+            You can contact me through my school email. 
+        </p> 
+ 
+        <a class="button" 
+           href="hkdbzstik@gmail.com"> 
+           Send Me an Email 
+        </a> 
+ 
+    </section> 
+ <h2>My Hobbies</h2> 
+ 
+    <p> 
+        During my free time, I enjoy doing the following activities: 
+    </p> 
+ 
+    <ul> 
+        <li>Reading a wattpad stories</li> 
+        <li>Watching movies</li> 
+        <li>Listening to music</li> 
+        <li>Spending time with my friends</li> 
+        <li>I love to do a make up</li> 
+    </ul> 
+ 
+</section>
+	 <h2>My Favorite Video</h2> 
+ 
+   	 <iframe 
+        width="560" 
+        height="315" 
+        src="file:///C:/Users/Admin/Downloads/f9454bf5628584b911a985988ec8ad73.mp4" 
+        title="YouTube video" 
+        allowfullscreen> 
+    </iframe> 
+ 
+</section>
+    <footer> 
+ 
+        <p> 
+            © 2026 My First Website 
+        </p> 
+ 
+        <p> 
+            Created by: Angela Bueno
+        </p> 
+ 
+    </footer> 
+ 
+</body> 
+</html> 
+
